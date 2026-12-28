@@ -2,6 +2,16 @@
 
 I used Python and pandas in Jupyter Notebook to clean two retail datasets, then built a two-page report in Power BI Desktop. The report lets users explore customer demographics and compare daily basket activity across a selected date range.
 
+## Dashboard Preview
+
+### 1. Customer Demographics Overview
+
+![Customer Overview](Customer_Overview.png)
+
+### 2. Basket Activity Analysis
+
+![Basket Activity](Basket_Activity.png)
+
 ## Report pages
 
 | Page | What it shows | Filters |
